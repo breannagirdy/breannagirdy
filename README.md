@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**breannagirdy/breannagirdy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, everyone! My name is Bre'Anna Girdy, and I'm all about growth. I went from studying my passion (English, Language, & Literature) to leveraging my love of learning to help the industries that pique my curiosity.
 
-Here are some ideas to get you started:
+By day, I am a data analyst and pricing specialist, working with Excel, SQL, and Python. By night, I am a Creative Writer maintaining my personal website with HTML (self-taught, by the way).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Here are a few of the skills you may see me use both on and off GitHub:
+
+•	MySQL Workbench (SQL)<br>
+•	Python<br>
+•	Jupyter Notebooks<br>
+•	Microsoft Excel<br>
+•	Tableau<br>
+•	PowerBI (brushing up, I promise!)<br>
+•	Generative AI<br>
+
+🌱 Want to ask me about my expertise? I'm happy to talk about Data Analytics and how it relates to:
+
+•	Transportation, Logistics, Supply Chain<br>
+•	Traditional and Independent Publishing<br>
+•	Arts Education<br>
